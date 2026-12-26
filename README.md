@@ -1,8 +1,22 @@
-<div align="center">
-
 # ♻️ PilahPintar
 
-#
+### Klasifikasi 12 Jenis Sampah Berbasis Citra dengan Deep Learning
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pilahpintar-sistem-klasifikasi-sampah-berbasis-citra.streamlit.app)
+[![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Keras](https://img.shields.io/badge/Keras-API-red?logo=keras&logoColor=white)](https://keras.io/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Garbage%20Classification-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/mostafaabla/garbage-classification)
+
+![Akurasi uji](https://img.shields.io/badge/Test%20Accuracy-94.8%25-brightgreen)
+![Model](https://img.shields.io/badge/Models-2-blue)
+![Kelas](https://img.shields.io/badge/Classes-12-purple)
+![Dataset](https://img.shields.io/badge/Dataset-15%2C515%20Images-8B5CF6)
+
+### Foto sampahnya, kenali jenisnya, buang dengan benar.
+
+Foto · Kenali · Pilah
 
 ---
 
@@ -22,7 +36,6 @@
 - [Demo Langsung](#-demo-langsung)
 - [Struktur Proyek](#-struktur-proyek)
 - [Teknologi](#-teknologi)
-- [Pengembangan Berikutnya](#-pengembangan-berikutnya)
 - [Referensi](#-referensi)
 - [Kontributor](#-kontributor)
 - [Lisensi](#-lisensi)
@@ -275,13 +288,52 @@ https://pilahpintar-sistem-klasifikasi-sampah-berbasis-citra.streamlit.app
 ## 📁 Struktur Proyek
 
 ```
-├── app.py                  # Aplikasi web
-├── src/                    # Data, training, evaluasi, komponen web
-├── outputs/models/         # Model, nama kelas, batas keyakinan
-├── outputs/reports/        # Grafik dan laporan evaluasi
-├── .streamlit/config.toml  # Tema
+PilahPintar/
+│
+├── .streamlit/
+│   └── config.toml                              # Tema aplikasi
+│
+├── outputs/
+│   ├── models/
+│   │   ├── class_names.json                     # Urutan 12 kelas
+│   │   ├── cnn.keras                            # Model CNN
+│   │   ├── mobilenetv2.keras                    # Model MobileNetV2
+│   │   └── threshold.json                       # Batas keyakinan
+│   ├── reports/
+│   │   ├── cnn_classification_report.txt
+│   │   ├── cnn_confusion_matrix.png
+│   │   ├── cnn_history.csv
+│   │   ├── cnn_history.png
+│   │   ├── mobilenetv2_classification_report.txt
+│   │   ├── mobilenetv2_confusion_matrix.png
+│   │   ├── mobilenetv2_history.csv
+│   │   ├── mobilenetv2_history.png
+│   │   └── perbandingan.csv                     # Ringkasan kedua model
+│   ├── class_names.json
+│   ├── distribusi_dataset.png
+│   └── distribusi_penyeimbangan.png
+│
+├── src/
+│   ├── choose_threshold.py                      # Menentukan batas keyakinan
+│   ├── classifier_page.py                       # Halaman scan
+│   ├── config.py                                # Konfigurasi
+│   ├── dashboard.py                             # Halaman perbandingan
+│   ├── dataset.py                               # Pipeline tf.data
+│   ├── evaluate.py                              # Evaluasi model
+│   ├── models.py                                # Arsitektur model
+│   ├── prepare_data.py                          # Pembersihan dan split data
+│   ├── preprocessing.py                         # Decode dan resize gambar
+│   ├── result_view.py                           # Panel hasil
+│   ├── train.py                                 # Training
+│   ├── ui.py                                    # Gaya tampilan
+│   └── waste_info.py                            # Saran pembuangan
+│
+├── .gitignore
+├── README.md
+├── app.py                                       # Aplikasi web
+├── pdm.lock
 ├── pyproject.toml
-└── requirements.txt        # Dependensi deploy
+└── requirements.txt                             # Dependensi deploy
 ```
 
 ---
@@ -289,14 +341,6 @@ https://pilahpintar-sistem-klasifikasi-sampah-berbasis-citra.streamlit.app
 ## 🔨 Teknologi
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-red?logo=keras&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![Colab](https://img.shields.io/badge/Colab-F9AB00?logo=googlecolab&logoColor=white)
-
----
-
-## 🔮 Pengembangan Berikutnya
-
-1. Menambah foto lokal Indonesia.
-2. Mendeteksi banyak benda dalam satu foto.
-3. Mengalibrasi nilai keyakinan.
 
 ---
 
