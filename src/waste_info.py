@@ -1,0 +1,28 @@
+# label: (nama tampilan, kategori, cara membuang)
+WASTE_INFO = {
+    "battery": ("Baterai", "B3 (berbahaya)",
+                "Jangan dibuang ke tempat sampah biasa. Kumpulkan di wadah kering, "
+                "lalu serahkan ke titik pengumpulan limbah elektronik atau B3."),
+    "biological": ("Sampah organik", "Organik",
+                   "Buang ke tempat sampah organik atau olah menjadi kompos."),
+    "brown-glass": ("Kaca cokelat", "Anorganik, daur ulang",
+                    "Bilas, lalu setor ke bank sampah. Kalau pecah, bungkus tebal dan beri tanda."),
+    "cardboard": ("Kardus", "Anorganik, daur ulang",
+                  "Lipat agar ringkas dan jaga tetap kering, lalu setor ke bank sampah."),
+    "clothes": ("Pakaian", "Guna ulang",
+                "Donasikan kalau masih layak. Kalau rusak, jadikan lap atau bahan kerajinan."),
+    "green-glass": ("Kaca hijau", "Anorganik, daur ulang",
+                    "Bilas, lalu setor ke bank sampah. Kalau pecah, bungkus tebal dan beri tanda."),
+    "metal": ("Logam", "Anorganik, daur ulang",
+              "Bersihkan sisa isinya, hati-hati tepi tajam, lalu setor ke bank sampah."),
+    "paper": ("Kertas", "Anorganik, daur ulang",
+              "Jaga tetap kering dan bersih. Kertas berminyak masuk residu."),
+    "plastic": ("Plastik", "Anorganik, daur ulang",
+                "Kosongkan, bilas, keringkan, lalu setor ke bank sampah."),
+    "shoes": ("Sepatu", "Guna ulang",
+              "Donasikan sepasang kalau masih layak. Kalau rusak, buang sebagai residu."),
+    "trash": ("Sampah residu", "Residu",
+              "Sulit didaur ulang. Buang ke tempat sampah residu."),
+    "white-glass": ("Kaca bening", "Anorganik, daur ulang",
+                    "Bilas, lalu setor ke bank sampah. Kalau pecah, bungkus tebal dan beri tanda."),
+}
