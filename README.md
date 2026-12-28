@@ -1,6 +1,6 @@
 # ♻️ PilahPintar
 
-### Klasifikasi 12 Jenis Sampah Berbasis Citra dengan Deep Learning
+### Klasifikasi 12 Jenis Sampah Berbasis Citra
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pilahpintar-sistem-klasifikasi-sampah-berbasis-citra.streamlit.app)
 [![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)](https://www.python.org/)
@@ -53,7 +53,7 @@ Banyak orang belum yakin cara memilah sampah. PilahPintar mengenali jenis sampah
 ### 🎓 Konteks Akademik
 - **Nama:** Muhammad Rajendra Alfaruq
 - **NIM:** 202510370110314
-- **Mata kuliah:** Pembelajaran Mesin (Ujian Akhir)
+- **Mata kuliah:** Pembelajaran Mesin (Ujian Akhir Praktikum)
 - **Kampus:** Universitas Muhammadiyah Malang
 - **Jenis data:** Gambar
 
